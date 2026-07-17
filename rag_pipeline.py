@@ -6,6 +6,9 @@ from rank_bm25 import BM25Okapi
 from sentence_transformers import CrossEncoder, SentenceTransformer
 import os
 from pypdf import PdfReader
+from dotenv import load_dotenv
+
+load_dotenv()
 
 class RAGPipeline:
     """to ingest a pdf, then retrieve with hybrid search + rerank, output with llm"""
