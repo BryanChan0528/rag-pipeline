@@ -1,3 +1,6 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+gradio
 pypdf
 langchain-text-splitters
 faiss-cpu
