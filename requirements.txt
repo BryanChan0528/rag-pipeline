@@ -1,0 +1,7 @@
+gradio
+pypdf
+langchain-text-splitters
+faiss-cpu
+rank_bm25
+sentence-transformers
+openai
