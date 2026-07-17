@@ -28,7 +28,7 @@ class RAGApp:
             
             with gr.Row():
                 pdf = gr.File(label="Upload PDF", file_types=[".pdf"], type="filepath")
-                status = gr.Textbox(label="Status", interative=False)
+                status = gr.Textbox(label="Status", interactive=False)
                 
             question = gr.Textbox(label="Question", placeholder="Ask about the document...")
             ask_btn = gr.Button("Ask", variant="primary")
