@@ -105,9 +105,8 @@ The broader motivation for this pattern: naive RAG's biggest failure mode is not
 ---
 
 ## Demo Video
-<video width="640" height="360" controls>
-  <source src="https://drive.google.com/file/d/19kU-kaRXP3NfpWz90loNfIfJ0WRUeGpo/view?usp=sharing" type="video/webm">
-</video>
+[Watch demo](demo/screen-capture.webm)
+![demo](demo/screen-capture.gif)
 
 ---
 
